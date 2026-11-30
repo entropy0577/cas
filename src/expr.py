@@ -92,7 +92,6 @@ class Div(BaseExpr):
     left: Expr
     right: Expr
     
-
 @dataclass(frozen=True, slots=True)
 class Neg(BaseExpr):
     operand: Expr
